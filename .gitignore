@@ -1,0 +1,14 @@
+# Fichiers Eclipse
+.classpath
+.project
+.settings/
+
+# Fichiers compilés Java
+*.class
+
+# Répertoires de build
+bin/
+target/
+
+# Autres fichiers inutiles
+*.log
